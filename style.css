@@ -1,0 +1,67 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+.hero {
+    background-image: url(background.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    border-bottom: 2px rgba(0, 0, 0, 0.644) ridge;
+}
+
+.navbar h1{
+    font-family: "Kavoon", serif;
+    color: aquamarine;
+    padding-left: 10px;
+    padding-top: 20px;
+    padding-bottom: 12px;
+}
+
+.navbar a{
+    font-family: "Rubik", sans-serif;
+    color: rgba(46, 49, 255, 0.767);
+    text-align: right;
+    padding-right: 10px;
+    text-decoration: none;
+    padding-top: 20px;
+}
+
+
+.navbar a:hover{
+    transition: 0.4s;
+    color: rgb(20, 23, 201);
+    border-bottom: 2px rgb(200, 141, 255) ridge;
+    cursor: pointer;
+}
+
+.herobody {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding-top: 50px;
+    gap: 40px;
+}
+
+.herobody h1{
+    font-family: "Pacifico", cursive;
+    font-size: 40px;
+    color: rgb(17, 146, 103);
+}
+
+.herobody h2{
+    font-family: "Lalezar", sans-serif;
+    color: rgb(93, 158, 102);
+}
